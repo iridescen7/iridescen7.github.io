@@ -13,6 +13,7 @@ project:
     - file: index.md
     - file: lecture_16_example.ipynb
     - file: project1/project1.ipynb
+    - file: project2/project2.ipynb
     
 site:
   template: book-theme
